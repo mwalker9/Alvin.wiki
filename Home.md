@@ -12,3 +12,4 @@ Welcome to the Alvin wiki!
 - wordtovec
 - uclassify.com
 - syllable dictionary from github.com/troywatson/Lawrence-Style-Checker/tree/master/dict
+- http://rhymebrain.com/api.html
